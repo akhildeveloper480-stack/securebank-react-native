@@ -161,9 +161,7 @@ yarn ios
 yarn android
 ```
 
-## 📄 License
 
-MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
